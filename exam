@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>100-Item Scholarship Exam Reviewer</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f4f4f9;
+            color: #333;
+        }
+        h1, h2 {
+            color: #2c3e50;
+        }
+        .quiz-section {
+            margin-bottom: 40px;
+            padding: 20px;
+            background-color: #fff;
+            border-radius: 10px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        .question {
+            margin-bottom: 15px;
+        }
+        button {
+            margin-top: 5px;
+            padding: 6px 12px;
+            background-color: #3498db;
+            color: #fff;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #2980b9;
+        }
+        .result {
+            margin-top: 5px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>100-Item Scholarship Exam Reviewer</h1>
+
+    <div id="quiz-container"></div>
+
+    <button onclick="showScore()">Submit All Answers</button>
+    <h2 id="final-score"></h2>
+
+    <script>
+        // Questions array: [question, options array, correct option index]
+        const questions = [
+            // Abstract (25 items)
+            ["Which figure completes the sequence? ○ △ □ ?", ["○","△","□","★"], 2],
+            ["Which shape comes next: ◼ ◻ ◼ ?", ["◼","◻","▲","●"], 1],
+            // Add 23 more abstract questions here...
+
+            // English (25 items)
+            ["Choose the synonym of 'Abundant':", ["Scarce","Plentiful","Tiny","Rare"], 1],
+            ["Choose the antonym of 'Generous':", ["Kind","Selfish","Helpful","Caring"], 1],
+            // Add 23 more English questions here...
+
+            // Science (25 items)
+            ["Chemical symbol for water?", ["H2O","CO2","O2","NaCl"], 0],
+            ["Planet closest to the Sun?", ["Venus","Earth","Mercury","Mars"], 2],
+            // Add 23 more Science questions here...
+
+            // Mathematics (25 items)
+            ["Solve: 12 × 8 = ?", ["96","88","108","100"], 0],
+            ["Solve: 45 ÷ 5 = ?", ["5","
